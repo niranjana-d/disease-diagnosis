@@ -1,0 +1,27 @@
+{
+    "Cataract": {
+        "cause": "Mostly age-related clouding of the eye's lens; can be caused by UV exposure or trauma.",
+        "first_aid": "Wear sunglasses to reduce UV exposure and avoid strain.",
+        "precaution": "Regular eye check-ups and control diabetes if present."
+    },
+    "Glaucoma": {
+        "cause": "Increased intraocular pressure damaging the optic nerve.",
+        "first_aid": "Avoid stress, lie down with head elevated, consult an ophthalmologist immediately.",
+        "precaution": "Regular eye pressure testing and early detection through screenings."
+    },
+    "Crossed Eyes": {
+        "cause": "May be caused by nerve issues, trauma, or congenital weakness in eye muscles.",
+        "first_aid": "Apply warm compresses and avoid eye strain until medical advice is given.",
+        "precaution": "Vision therapy and regular optometrist visits in children."
+    },
+    "Diabetic retinopathy": {
+        "cause": "Damage to retinal blood vessels due to uncontrolled blood sugar.",
+        "first_aid": "Control blood sugar and schedule urgent eye exam.",
+        "precaution": "Routine eye exams, strict diabetes management."
+    },
+    "Normal": {
+        "cause": "No abnormalities found in the eye.",
+        "first_aid": "No immediate steps required.",
+        "precaution": "Maintain healthy vision through proper sleep, diet, and hydration."
+    }
+}

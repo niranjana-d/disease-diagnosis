@@ -1,0 +1,56 @@
+{
+    "niranjanad@gmail.com": [
+        {
+            "category": "Plant",
+            "prediction": "Pepper bell - Bacterial spot",
+            "timestamp": "2025-11-19 22:17:00"
+        },
+        {
+            "category": "Animal",
+            "prediction": "Dermatitis",
+            "timestamp": "2025-11-19 22:18:22"
+        },
+        {
+            "category": "Human",
+            "prediction": "Glaucoma",
+            "timestamp": "2025-11-19 22:22:43"
+        },
+        {
+            "category": "Plant",
+            "prediction": "Corn (maize) - healthy",
+            "timestamp": "2025-11-19 22:25:01"
+        },
+        {
+            "category": "Plant",
+            "prediction": "Grape - Esca (Black Measles)",
+            "timestamp": "2025-11-19 22:25:32"
+        },
+        {
+            "category": "Animal",
+            "prediction": "ringworm",
+            "timestamp": "2025-11-19 22:26:23"
+        },
+        {
+            "category": "Human",
+            "prediction": "Diabetic retinopathy",
+            "timestamp": "2025-11-19 22:27:25"
+        }
+    ],
+    "test@gmail.com": [
+        {
+            "category": "Plant",
+            "prediction": "Grape - Black rot",
+            "timestamp": "2025-11-19 22:44:45"
+        },
+        {
+            "category": "Animal",
+            "prediction": "Dermatitis",
+            "timestamp": "2025-11-19 22:45:13"
+        },
+        {
+            "category": "Human",
+            "prediction": "Cataract",
+            "timestamp": "2025-11-19 22:45:36"
+        }
+    ]
+}

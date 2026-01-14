@@ -1,0 +1,54 @@
+.navbar {
+  width: 100%;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  position: sticky;
+  top: 0;
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+  z-index: 100;
+}
+
+.nav-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login {
+  background: linear-gradient(135deg, #42a5f5, #1e88e5);
+}
+
+.register {
+  background: linear-gradient(135deg, #ba68c8, #8e24aa);
+}
+
+.logout {
+  background: linear-gradient(135deg, #ef5350, #d32f2f);
+}
+
+.nav-btn:hover {
+  transform: scale(1.05);
+}
+
+.theme-btn {
+  padding: 10px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.4);
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+}
+
+.theme-btn:hover {
+  transform: scale(1.1);
+  background: rgba(255,255,255,0.6);
+}

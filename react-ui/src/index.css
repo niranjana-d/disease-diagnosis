@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+:root {
+  --bg: #e0f7fa;
+  --card: rgba(255,255,255,0.85);
+  --text: #000;
+  --button: #4caf50;
+}
+
+[data-theme="dark"] {
+  --bg: #0e0e0e;
+  --card: rgba(30,30,30,0.8);
+  --text: #f4f4f4;
+  --button: #43a047;
+  transition: 0.3s ease;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: 0.3s ease;
+}
+
+.card, .home-card, .diagnosis-card {
+  background: var(--card) !important;
+}

@@ -1,0 +1,32 @@
+{
+    "demodicosis": {
+        "cause": "Caused by Demodex mites due to a weakened immune system.",
+        "first_aid": "Bathe with medicated shampoo and consult a veterinarian immediately.",
+        "precaution": "Keep environment clean, strengthen immunity, regular vet checks."
+    },
+    "Dermatitis": {
+        "cause": "Often caused by allergies, parasites, or skin infections.",
+        "first_aid": "Clean affected area with mild antiseptic; avoid scratching.",
+        "precaution": "Maintain hygiene, avoid known allergens, balanced diet."
+    },
+    "Fungal_infections": {
+        "cause": "Usually caused by environmental fungi such as ringworm.",
+        "first_aid": "Isolate the infected pet, clean wounds, start antifungal treatment.",
+        "precaution": "Keep fur dry, sanitize bedding, limit outdoor exposure."
+    },
+    "Healthy": {
+        "cause": "No signs of disease detected.",
+        "first_aid": "No immediate action needed.",
+        "precaution": "Maintain regular grooming and wellness checks."
+    },
+    "Hypersensitivity": {
+        "cause": "Possible causes include food allergies, pollen, or dust mites.",
+        "first_aid": "Apply soothing creams and consult vet to identify allergen.",
+        "precaution": "Monitor for reactions, switch to hypoallergenic products if needed."
+    },
+    "ringworm": {
+        "cause": "Highly contagious fungal infection, can spread to humans.",
+        "first_aid": "Apply antifungal ointments and isolate infected pet.",
+        "precaution": "Disinfect surroundings, limit contact, regular bathing."
+    }
+}
